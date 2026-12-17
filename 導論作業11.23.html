@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -53,25 +54,32 @@
     <div class="container">
         <h1>個人履歷表</h1>
 
-        <div class="section info-box" style="display:flex; align-items:center; gap:20px;">
-            <img src="頭貼.jpg" style="width:100px; border-radius:12px; float:left; margin-right:20px;">
-            <p><strong>姓名：</strong>吳侑潔</p>
-            <p><strong>學校 / 系所：</strong>亞洲大學 經營管理學系大一學生</p>
-            <p><strong>Email：</strong>anna518517@gmail.com</p>
-           
-
-            
+        <div class="section info-box"
+             style="display:flex; align-items:center; gap:20px;">
+            <img src="頭貼.jpg"
+                 style="width:100px; border-radius:12px;">
+            <div>
+                <p><strong>姓名：</strong>吳侑潔</p>
+                <p><strong>學號：</strong>114031095</p>
+                <p><strong>學校 / 系所：</strong>
+                    亞洲大學 經營管理學系大二學生
+                </p>
+            </div>
         </div>
 
         <h2>個人簡介</h2>
         <div class="section">
-            <p>我是亞洲大學經營管理學系的學生，對企業管理、行銷策略與資料分析有濃厚興趣，具備良好的團隊合作能力、溝通能力與主動學習精神。</p>
+            <p>
+                我是亞洲大學經營管理學系的學生，
+                對企業管理、行銷策略與資料分析有濃厚興趣，
+                具備良好的團隊合作能力、溝通能力與主動學習精神。
+            </p>
         </div>
 
         <h2>學歷</h2>
         <div class="section">
             <ul>
-                <li>亞洲大學 經營管理學系 — 就讀中</li>
+                <li>亞洲大學 經營管理學系 — 就讀中（二年級）</li>
             </ul>
         </div>
 
@@ -81,7 +89,6 @@
                 <li>資料分析與基本統計能力</li>
                 <li>行銷企劃撰寫</li>
                 <li>文書處理：Word、PowerPoint、Excel</li>
-                
             </ul>
         </div>
 
@@ -94,21 +101,34 @@
             </ul>
         </div>
 
-        <button onclick="exportPDF()" style="padding:10px 20px; border:none; background:#555; color:white; border-radius:6px; cursor:pointer; margin-bottom:20px;">匯出為 PDF</button>
+        <button onclick="exportPDF()"
+            style="padding:10px 20px; border:none;
+            background:#555; color:white; border-radius:6px;
+            cursor:pointer; margin-bottom:20px;">
+            匯出為 PDF
+        </button>
 
-        <h2>作品展示（可搭配 JavaScript）</h2>
+        <h2>作品展示（JavaScript）</h2>
         <div class="section">
-            <button onclick="showMessage()" style="padding:10px 20px; border:none; background:#333; color:white; border-radius:6px; cursor:pointer;">點我看訊息</button>
+            <button onclick="showMessage()"
+                style="padding:10px 20px; border:none;
+                background:#333; color:white;
+                border-radius:6px; cursor:pointer;">
+                點我看訊息
+            </button>
             <p id="msg" style="margin-top:15px; font-weight:bold;"></p>
         </div>
     </div>
 
     <script>
         function showMessage() {
-            document.getElementById("msg").textContent = "感謝觀看我的履歷！";
+            document.getElementById("msg").textContent =
+                "感謝觀看我的履歷！";
         }
-    function exportPDF() { window.print(); }
+
+        function exportPDF() {
+            window.print();
+        }
     </script>
 </body>
 </html>
-
